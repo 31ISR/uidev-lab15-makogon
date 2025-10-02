@@ -15,7 +15,7 @@ body {
 }
 
 .calculator {
-    width: 320px;
+    width: 340px;
     background-color: #1c1c1e;
     border-radius: 16px;
     overflow: hidden;
@@ -42,7 +42,8 @@ body {
 
 .button {
     height: 65px;
-    border-radius: 50%;
+    width: 65px;
+    border-radius: 100%;
     border: none;
     font-size: 24px;
     font-weight: 500;
@@ -72,4 +73,5 @@ body {
 .span-2 {
     grid-column: span 2;
     border-radius: 35px;
+    width: 140px;
 }
